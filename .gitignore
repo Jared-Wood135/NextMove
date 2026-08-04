@@ -1,1 +1,2 @@
-# Empty for now
+# Ignore any templates residing in REPO
+template*
