@@ -33,7 +33,7 @@
 
 [Back to Table of Contents](#table-of-contents)
 
-- `./Research`
+- `./docs`
 	- Definition of the problem and how this project aims to resolve it
 	- Decisions on how to accurately pull and house real-time data
 	- Decisions on how the web/phone application UI
