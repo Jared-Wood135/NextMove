@@ -1,4 +1,4 @@
-\documentclass[11pt]{article}
+\documentclass[12pt]{article}
 \usepackage[margin=1in]{geometry}
 \usepackage{fancyvrb}
 \usepackage{listings}
@@ -9,14 +9,14 @@
 \usepackage{titlesec}
 \usepackage{courier}
 \usepackage{pdfpages}
-\usepackage{minted} % optional, requires --shell-escape
+\usepackage{minted}
 \usepackage{caption}
-\usepackage{xurl} % Allows URLs to break anywhere
-\usepackage[hidelinks]{hyperref} % Clickable links without the ugly boxes
-\urlstyle{same} % Makes URL font match the surrounding text (MLA style)
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+\urlstyle{same}
 
 
-\title{Notes}
+\title{NextMove Scope and Research}
 \author{Jared Wood}
 \date{\today}
 
@@ -54,18 +54,18 @@
   \StrBehind{#1}{ }[\Stripped]%
   \markboth{\Stripped}{}%
 }
-\usepackage{etoolbox}  % for tracking current section/subsection
+\usepackage{etoolbox}
 
 % Fancy Header Setup
 \pagestyle{fancy}
-\fancyhf{}  % clear all default header/footer
+\fancyhf{}
 \renewcommand{\headrulewidth}{0.4pt}
 
 \usepackage{hyperref}
 % Section on left, subsection in center, TOC on right
-\fancyhead[L]{PAGE: \thepage}     % Section title
-\fancyhead[C]{\leftmark}    % Subsection title
-\fancyhead[R]{\hyperlink{toc}{\textbf{Back to TOC}}}  % TOC link
+\fancyhead[L]{PAGE: \thepage}
+\fancyhead[C]{\leftmark}
+\fancyhead[R]{\hyperlink{toc}{\textbf{Back to TOC}}}
 
 % Track section/subsection titles
 \pretocmd{\section}{\strippedsection{#1}}{}{}
@@ -89,152 +89,161 @@
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % END PAGE BUFFER
-% START Chapter 1
+% START Problem Overview
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 % Page Header
 \newpage
-\section{Chapter 1}
+\section{Problem Overview}
 
 % Page Contents
-\subsection{Definitions}
+\subsection{Life and Money}
+
+\noindent\rule{\linewidth}{1pt}
+
+\subsection{NextMove}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% END Problem Overview
+% START Architecture
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Page Header
+\newpage
+\section{Architecture}
+
+% Page Contents
+\subsection{Frontend}
+
+\noindent\rule{\linewidth}{1pt}
+
+\subsection{Backend}
+
+\noindent\rule{\linewidth}{1pt}
+
+\subsection{Databases}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% END Architecture
+% START Database Research
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Page Header
+\newpage
+\section{Database Research}
+
+% Page Contents
+\subsection{Default Profiles}
+
+\noindent\rule{\linewidth}{1pt}
+
+\subsection{Debt By Age Bands}
+
+\noindent\rule{\linewidth}{1pt}
+
+\subsection{Home Buying}
+
+\noindent\rule{\linewidth}{1pt}
+
+\subsection{Home Renting}
+
+\noindent\rule{\linewidth}{1pt}
+
+\subsection{Utilities (Water, Gas, Electricity, Trash)}
+
+\noindent\rule{\linewidth}{1pt}
+
+\subsection{Meals}
+
+\noindent\rule{\linewidth}{1pt}
+
+\subsection{Insurance}
+
+\noindent\rule{\linewidth}{1pt}
+
+\subsection{Internet}
+
+\noindent\rule{\linewidth}{1pt}
+
+\subsection{Cellular}
+
+\noindent\rule{\linewidth}{1pt}
+
+\subsection{Gas}
+
+\noindent\rule{\linewidth}{1pt}
+
+\subsection{Jobs}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% END Database Research
+% START Version 1.0.0 Objectives
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Page Header
+\newpage
+\section{Version 1.0.0 Objectives}
+
+% Page Contents
+\subsection{Frontend}
 \begin{itemize}
     \item a
 \end{itemize}
 \noindent\rule{\linewidth}{1pt}
 
-\subsection{Examples}
-\begin{itemize}
-    \item a
-\end{itemize}
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-% END Chapter 1
-% START Chapter 2
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
-% Page Header
-\newpage
-\section{Chapter 2}
-
-% Page Contents
-\subsection{Definitions}
+\subsection{Backend}
 \begin{itemize}
     \item a
 \end{itemize}
 \noindent\rule{\linewidth}{1pt}
 
-\subsection{Examples}
-\begin{itemize}
-    \item a
-\end{itemize}
+\subsection{Databases}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-% END Chapter 2
-% START Chapter 3
+% END Version 1.0.0 Objectives
+% START Future Ideas
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 % Page Header
 \newpage
-\section{Chapter 3}
+\section{Future Ideas}
 
 % Page Contents
-\subsection{Definitions}
+\subsection{Frontend}
 \begin{itemize}
     \item a
 \end{itemize}
 \noindent\rule{\linewidth}{1pt}
 
-\subsection{Examples}
-\begin{itemize}
-    \item a
-\end{itemize}
-
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-% END Chapter 3
-% START Chapter 4
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
-% Page Header
-\newpage
-\section{Chapter 4}
-
-% Page Contents
-\subsection{Definitions}
+\subsection{Backend}
 \begin{itemize}
     \item a
 \end{itemize}
 \noindent\rule{\linewidth}{1pt}
 
-\subsection{Examples}
-\begin{itemize}
-    \item a
-\end{itemize}
+\subsection{Databases}
+
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-% END Chapter 4
-% START Chapter 5
+% END Future Ideas
+% START Bibliography
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 % Page Header
 \newpage
-\section{Chapter 5}
+\section{Bibliography}
 
 % Page Contents
-\subsection{Definitions}
-\begin{itemize}
-    \item a
-\end{itemize}
-\noindent\rule{\linewidth}{1pt}
-
-\subsection{Examples}
-\begin{itemize}
-    \item a
-\end{itemize}
+\begin{enumerate}
+    \item U.S. Department of Housing and Urban Development.\
+    \emph{Fair Market Rent Datasets}.\
+    2026.\
+    \url{https://www.huduser.gov/portal/datasets/fmr.html}0
+\end{enumerate}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-% END Chapter 5
-% START Chapter 6
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
-% Page Header
-\newpage
-\section{Chapter 6}
-
-% Page Contents
-\subsection{Definitions}
-\begin{itemize}
-    \item a
-\end{itemize}
-\noindent\rule{\linewidth}{1pt}
-
-\subsection{Examples}
-\begin{itemize}
-    \item a
-\end{itemize}
-
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-% END Chapter 6
-% START Chapter 7
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
-% Page Header
-\newpage
-\section{Chapter 7}
-
-% Page Contents
-\subsection{Definitions}
-\begin{itemize}
-    \item a
-\end{itemize}
-\noindent\rule{\linewidth}{1pt}
-
-\subsection{Examples}
-\begin{itemize}
-    \item a
-\end{itemize}
-
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-% END Chapter 7
+% END Bibliography
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 \end{document}
