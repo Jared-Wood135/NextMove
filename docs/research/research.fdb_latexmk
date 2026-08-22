@@ -1,6 +1,6 @@
 # Fdb version 4
-["pdflatex"] 1787270627.38433 "/Users/manupfool/Desktop/personalProjects/NextMove/docs/research/research.tex" "research.pdf" "research" 1787270629.41321 0
-  "/Users/manupfool/Desktop/personalProjects/NextMove/docs/research/research.tex" 1787270627.07798 7697 6b8cfd8100c6e7d5f6cd7acaa83e560a ""
+["pdflatex"] 1787376152.77814 "/Users/manupfool/Desktop/personalProjects/NextMove/docs/research/research.tex" "research.pdf" "research" 1787376155.79817 0
+  "/Users/manupfool/Desktop/personalProjects/NextMove/docs/research/research.tex" 1787376152.38073 8474 4f79b0843c863b6cf466634621423c9c ""
   "/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc" 1136849721 2900 1537cc8184ad1792082cd229ecc269f4 ""
   "/usr/local/texlive/2025/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/local/texlive/2025/texmf-dist/fonts/tfm/jknappen/ec/tcrm1200.tfm" 1136768653 1536 74b7293ec3713bb7fdca8dd1bd1f469c ""
@@ -122,10 +122,10 @@
   "/usr/local/texlive/2025/texmf-var/fonts/map/pdftex/updmap/pdftex.map" 1758413846 5467155 19efa205003f9ecad95fbbaa6ff24da1 ""
   "/usr/local/texlive/2025/texmf-var/web2c/pdftex/pdflatex.fmt" 1741450574 3345740 46b66fdb0378f7bf5921b5eabf1762b8 ""
   "/usr/local/texlive/2025/texmf.cnf" 1741450484 577 418a7058ec8e006d8704f60ecd22c938 ""
-  "research.aux" 1787270629.28215 3026 486e2a4d6cab0d3be430fe75c95c32ca "pdflatex"
-  "research.out" 1787270629.28359 3229 9dff51f42c8c1562e8c64809a43d6145 "pdflatex"
-  "research.tex" 1787270627.07798 7697 6b8cfd8100c6e7d5f6cd7acaa83e560a ""
-  "research.toc" 1787270629.28409 1649 186832514586a0fdc0aa386779736286 "pdflatex"
+  "research.aux" 1787376155.62216 3026 486e2a4d6cab0d3be430fe75c95c32ca "pdflatex"
+  "research.out" 1787376155.62365 3229 9dff51f42c8c1562e8c64809a43d6145 "pdflatex"
+  "research.tex" 1787376152.38073 8474 4f79b0843c863b6cf466634621423c9c ""
+  "research.toc" 1787376155.62417 1649 186832514586a0fdc0aa386779736286 "pdflatex"
   (generated)
   "research.aux"
   "research.log"
