@@ -155,15 +155,34 @@ The application will have a clean and unclutered home page upon login where a da
 The dashboard will have an easy to digest segmentation with colors of the budget as well as a few benchmark numbers that may be useful.\  
 At all points of the application, there will be an easy-to-access navigation dropdown menu whose navigation should be intuitive.\
 
-Future versions will expound on the capabilities of the software, but a good homescreen is the objective for now.
+Future versions will expound on the capabilities of the software, but a good homescreen is the objective for now.  Profile saving will be later.
 
 \noindent\rule{\linewidth}{1pt}
 
 \subsection{Backend}
 
+Python will be the primary code language for the backend unless there is a limitation of Python during development of NextMove.\  
+Besides the frontend maintaining user information, the backend is largely going to consist of numerous databases in which will be\ 
+routinely updated by connecting to sources of information and parsing them particularly for use within the application.\
+A master database updater Python file will maintain running all the successfully pulled datasets for easy routine updates as\ 
+well as if there should be any issues during updates, it will be flagged during this master file.\  
+Outside of database management, Python will handle API requests from the frontend, fetch the desired information and any\ 
+mutations where necessary per the user's request and serve it back to the frontend to be displayed.
+
 \noindent\rule{\linewidth}{1pt}
 
 \subsection{Databases}
+
+Each dataset will likely update every month depending on limitations and accessibility to reputable and accurate information.  Previous versions\  
+of the database will be maintained for reference and future projections as the project grows.  For each specific dataset, there should\ 
+be a corresponding Python file that will attempt to connect, parse and store each information along with a script to test if information\ 
+is as expected.
+
+Due to the very volatile nature of housing being the larger portion of expenditure, attempts to distill information as closely to a small area\ 
+is important so that default budget estimates are as close and reliable for users as possible.  For this reason, using all US zip codes as a sort\ 
+of primary joining key for all datasets would be ideal to getting the most accurate information.  Furthermore because of this constraint,\ 
+dataset size will be observed and managed accordingly as information is pulled to better understand how much storage is necessary as well\ 
+as natural limitations of information gathering in general since there must exist zip code corroboration to all garnered information.
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % END Architecture
