@@ -9,9 +9,9 @@
 \contentsline {subsection}{Default Profiles}{5}{subsection*.9}%
 \contentsline {subsection}{Debt By Age Bands}{5}{subsection*.10}%
 \contentsline {subsection}{Home Buying}{5}{subsection*.11}%
-\contentsline {subsection}{Home Renting}{5}{subsection*.12}%
-\contentsline {subsection}{Utilities (Water, Gas, Electricity, Trash)}{5}{subsection*.13}%
-\contentsline {subsection}{Meals}{5}{subsection*.14}%
+\contentsline {subsection}{Home Renting}{6}{subsection*.12}%
+\contentsline {subsection}{Utilities (Water, Gas, Electricity, Trash)}{6}{subsection*.13}%
+\contentsline {subsection}{Meals}{6}{subsection*.14}%
 \contentsline {subsection}{Insurance}{6}{subsection*.15}%
 \contentsline {subsection}{Internet}{6}{subsection*.16}%
 \contentsline {subsection}{Cellular}{6}{subsection*.17}%
